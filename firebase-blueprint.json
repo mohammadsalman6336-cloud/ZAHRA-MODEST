@@ -1,0 +1,193 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "A luxury modest fashion product available in the ZEHRA MODEST catalog.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "sku": { "type": "string", "minLength": 2, "maxLength": 40, "pattern": "^[A-Za-z0-9_\\-]+$" },
+        "category": {
+          "type": "string",
+          "enum": ["Hijabs", "Niqabs", "Stoles", "Accessories", "Abayas", "Kaftans", "Co-ords"]
+        },
+        "subtitle": { "type": "string", "maxLength": 120 },
+        "description": { "type": "string", "minLength": 4, "maxLength": 2000 },
+        "price": { "type": "number", "description": "Selling price in INR" },
+        "originalPrice": { "type": "number", "description": "Optional MRP / original price in INR" },
+        "stock": { "type": "number", "description": "Current inventory units" },
+        "rating": { "type": "number", "description": "Average star rating 0-5" },
+        "reviewCount": { "type": "number", "description": "Total number of reviews" },
+        "colors": { "type": "array", "description": "Bounded list (max 8) of color swatch maps {name, hex}" },
+        "sizes": { "type": "array", "description": "Bounded list (max 6) of size option strings" },
+        "imageUrl": { "type": "string", "maxLength": 1200 },
+        "gallery": { "type": "array", "description": "Bounded list (max 6) of gallery image URL strings" },
+        "badge": { "type": "string", "maxLength": 40 },
+        "featured": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "sku", "category", "description", "price", "stock", "rating", "reviewCount", "colors", "sizes", "imageUrl", "featured", "createdAt", "updatedAt"]
+    },
+    "Review": {
+      "title": "Review",
+      "description": "Customer review attached to a product.",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "authorName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "rating": { "type": "number" },
+        "comment": { "type": "string", "minLength": 3, "maxLength": 1000 },
+        "verifiedBuyer": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["productId", "userId", "authorName", "rating", "comment", "verifiedBuyer", "createdAt"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private customer profile containing PII isolated to owner and admin.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "fullName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "phone": { "type": "string", "maxLength": 32 },
+        "preferredCurrency": { "type": "string", "enum": ["INR", "USD", "AED", "EUR", "GBP"] },
+        "defaultAddress": { "type": "string", "maxLength": 400 },
+        "notifyOrders": { "type": "boolean" },
+        "notifyPromos": { "type": "boolean" },
+        "wishlist": { "type": "array", "description": "Bounded list (max 50) of saved product IDs" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "fullName", "email", "preferredCurrency", "notifyOrders", "notifyPromos", "wishlist", "createdAt", "updatedAt"]
+    },
+    "Address": {
+      "title": "Address",
+      "description": "Saved delivery address belonging to a customer.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "fullName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "line1": { "type": "string", "minLength": 3, "maxLength": 240 },
+        "city": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "state": { "type": "string", "maxLength": 80 },
+        "postalCode": { "type": "string", "maxLength": 24 },
+        "country": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "phone": { "type": "string", "minLength": 4, "maxLength": 32 },
+        "isDefault": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "label", "fullName", "line1", "city", "country", "phone", "isDefault", "createdAt", "updatedAt"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer purchase order with payment details and shipment tracking status.",
+      "type": "object",
+      "properties": {
+        "orderNumber": { "type": "string", "minLength": 2, "maxLength": 24, "pattern": "^#[0-9A-Za-z\\-]+$" },
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "customerName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "customerEmail": { "type": "string", "format": "email", "maxLength": 160 },
+        "items": { "type": "array", "description": "Bounded list (max 25) of ordered item maps" },
+        "shippingAddress": { "type": "string", "minLength": 5, "maxLength": 500 },
+        "shippingPhone": { "type": "string", "minLength": 4, "maxLength": 32 },
+        "paymentMethod": { "type": "string", "enum": ["upi", "card", "netbanking", "cod"] },
+        "paymentDetail": { "type": "string", "maxLength": 120 },
+        "promoCode": { "type": "string", "maxLength": 40 },
+        "discount": { "type": "number" },
+        "subtotal": { "type": "number" },
+        "shippingFee": { "type": "number" },
+        "gst": { "type": "number" },
+        "total": { "type": "number" },
+        "status": {
+          "type": "string",
+          "enum": ["Pending", "Processing", "Shipped", "Out for Delivery", "Delivered", "Cancelled"]
+        },
+        "courier": { "type": "string", "maxLength": 80 },
+        "waybill": { "type": "string", "maxLength": 60 },
+        "estimatedDelivery": { "type": "string", "maxLength": 60 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["orderNumber", "userId", "customerName", "customerEmail", "items", "shippingAddress", "shippingPhone", "paymentMethod", "discount", "subtotal", "shippingFee", "gst", "total", "status", "courier", "waybill", "estimatedDelivery", "createdAt", "updatedAt"]
+    },
+    "Banner": {
+      "title": "Banner",
+      "description": "Homepage hero or promotional editorial banner configured by admins.",
+      "type": "object",
+      "properties": {
+        "slot": { "type": "string", "enum": ["hero", "new_arrivals", "editorial"] },
+        "kicker": { "type": "string", "maxLength": 80 },
+        "headline": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "subheadline": { "type": "string", "maxLength": 300 },
+        "ctaLabel": { "type": "string", "minLength": 1, "maxLength": 50 },
+        "imageUrl": { "type": "string", "maxLength": 1200 },
+        "active": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slot", "headline", "subheadline", "ctaLabel", "imageUrl", "active", "updatedAt"]
+    },
+    "Inquiry": {
+      "title": "Inquiry",
+      "description": "Customer contact or boutique styling inquiry.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "subject": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "message": { "type": "string", "minLength": 5, "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "email", "subject", "message", "createdAt"]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Trusted admin role assignment document keyed by UID.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Publicly readable catalog of modest fashion products; admin-only writes."
+    },
+    "/products/{productId}/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/Review" },
+      "description": "Publicly readable product reviews; verified authenticated users may post reviews."
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile and wishlist; strictly readable/writable by owner or admin."
+    },
+    "/users/{userId}/addresses/{addressId}": {
+      "schema": { "$ref": "#/entities/Address" },
+      "description": "Customer saved delivery addresses; restricted to owning user or admin."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer orders; owners can create and read their own orders, admins can read and update all."
+    },
+    "/banners/{bannerId}": {
+      "schema": { "$ref": "#/entities/Banner" },
+      "description": "Promotional homepage banners; publicly readable, admin-only writes."
+    },
+    "/inquiries/{inquiryId}": {
+      "schema": { "$ref": "#/entities/Inquiry" },
+      "description": "Contact form inquiries; verified users can submit, admins can read."
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Admin allowlist checked by security rules; admin-only access."
+    }
+  }
+}

@@ -1,0 +1,526 @@
+<!DOCTYPE html><html class="h-full" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Customer Account &amp; Order Tracking - ZEHRA MODEST</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Poppins:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "secondary": "#725b38",
+            "tertiary-fixed-dim": "#d3c4b8",
+            "surface": "#fcf9f5",
+            "on-tertiary": "#ffffff",
+            "background": "#fcf9f5",
+            "tertiary-container": "#221a13",
+            "inverse-on-surface": "#f3f0ec",
+            "secondary-fixed-dim": "#e0c298",
+            "surface-bright": "#fcf9f5",
+            "error": "#ba1a1a",
+            "surface-container": "#f0ede9",
+            "on-secondary-fixed-variant": "#584323",
+            "on-tertiary-fixed-variant": "#4f453c",
+            "on-primary-fixed-variant": "#474746",
+            "secondary-fixed": "#fedeb2",
+            "primary-fixed": "#e5e2e1",
+            "secondary-container": "#fedeb2",
+            "surface-container-low": "#f6f3ef",
+            "on-secondary": "#ffffff",
+            "primary-fixed-dim": "#c8c6c5",
+            "surface-tint": "#5f5e5e",
+            "primary-container": "#1c1b1b",
+            "on-tertiary-container": "#8e8277",
+            "on-secondary-fixed": "#281800",
+            "tertiary": "#000000",
+            "on-tertiary-fixed": "#221a13",
+            "on-primary": "#ffffff",
+            "primary": "#000000",
+            "on-secondary-container": "#78603e",
+            "inverse-primary": "#c8c6c5",
+            "on-primary-fixed": "#1c1b1b",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed": "#f0e0d3",
+            "on-primary-container": "#858383",
+            "outline": "#747878",
+            "inverse-surface": "#31302e",
+            "surface-variant": "#e5e2de",
+            "error-container": "#ffdad6",
+            "on-error": "#ffffff",
+            "surface-container-high": "#ebe8e4",
+            "surface-dim": "#dcdad6",
+            "outline-variant": "#c4c7c7",
+            "surface-container-highest": "#e5e2de",
+            "on-surface": "#1c1c1a",
+            "on-surface-variant": "#444748",
+            "on-background": "#1c1c1a"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "space-xl": "3rem",
+            "space-xs": "0.25rem",
+            "margin": "2rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-sm": ["Playfair Display"],
+            "label-md": ["Poppins"],
+            "body-md": ["Poppins"],
+            "headline-md": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-xl-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "body-sm": ["Poppins"],
+            "body-lg": ["Poppins"],
+            "label-sm": ["Poppins"],
+            "headline-xl": ["Playfair Display"]
+          },
+          "fontSize": {
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "500" }],
+            "headline-xl-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md h-full flex flex-col justify-between selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar Component -->
+<header class="bg-surface dark:bg-inverse-surface w-full z-50 sticky top-0">
+<div class="flex justify-between items-center w-full px-gutter py-space-md max-w-7xl mx-auto">
+<div class="flex items-center gap-8">
+<a class="flex items-center" href="#"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZawREMQoAPYwRQHCM2BoFPimCSACysIs32c4ClUsuhXZ_2-XVBBhuNvYUGGy9fK94CqgJi55ImdXu2OYWLea44r9EgUPcrnh-cuDhjGmp1QI6ZkotCrac9jejWSbQhDr3ubmnuDLuqw0m3XryZPXCuRxJSQQOLfKI4Sh7DmzOb4fslqge4oFcouPPPPcyBVmuUo4iFHxoNlv0g0i8pW2bhgTu5s9i20XYsw4aqEZFbJhZZx0Cr12UDg" alt="ZEHRA MODEST" class="h-10 object-contain"></a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Home</a>
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Shop</a>
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Categories</a>
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">About</a>
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Contact</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-1 text-label-md font-label-md text-on-surface-variant hover:text-primary transition-all duration-200">
+<span class="material-symbols-outlined text-[20px]">currency_exchange</span>
+<span class="hidden sm:inline">USD</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all duration-200 p-1">
+<span class="material-symbols-outlined text-[22px]">search</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all duration-200 p-1 relative">
+<span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span>
+</button>
+<button class="md:hidden text-on-surface-variant hover:text-primary transition-all duration-200 p-1 ml-2" id="mobile-menu-btn">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu Dropdown -->
+<div class="hidden md:hidden bg-surface-container-low px-gutter py-space-md border-b border-outline/10" id="mobile-menu">
+<nav class="flex flex-col gap-3">
+<a class="text-label-md font-label-md text-on-surface-variant" href="#">Home</a>
+<a class="text-label-md font-label-md text-on-surface-variant" href="#">Shop</a>
+<a class="text-label-md font-label-md text-on-surface-variant" href="#">Categories</a>
+<a class="text-label-md font-label-md text-on-surface-variant" href="#">About</a>
+<a class="text-label-md font-label-md text-on-surface-variant" href="#">Contact</a>
+</nav>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-gutter py-space-xl">
+<!-- Page Header -->
+<div class="mb-space-lg">
+<h1 class="text-headline-lg font-headline-lg text-on-surface mb-2">My Account</h1>
+<p class="text-body-md font-body-md text-on-surface-variant">Manage your profile details, track recent orders, and view your saved modest fashion favorites.</p>
+</div>
+<!-- Layout Grid: Sidebar + Content Area -->
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-space-xl items-start">
+<!-- Account Sidebar Navigation -->
+<aside class="lg:col-span-1 bg-surface-container-low border border-outline/20 p-space-md rounded-lg">
+<div class="flex items-center gap-3 pb-space-md mb-space-md border-b border-outline/10">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center text-headline-sm font-headline-sm text-on-surface">
+            ZM
+          </div>
+<div>
+<h2 class="text-label-md font-label-md font-bold text-on-surface">Zahra Al-Mansoori</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">zahra.m@example.com</p>
+</div>
+</div>
+<nav class="flex flex-col gap-1" id="account-nav">
+<button class="tab-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-label-md font-label-md transition-all text-primary bg-surface-container-high font-bold" data-target="profile" onclick="switchTab('profile')">
+<span class="material-symbols-outlined text-[20px]">person</span>
+            Profile
+          </button>
+<button class="tab-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-label-md font-label-md transition-all text-on-surface-variant hover:bg-surface-container hover:text-primary" data-target="orders" onclick="switchTab('orders')">
+<span class="material-symbols-outlined text-[20px]">package_2</span>
+            My Orders
+          </button>
+<button class="tab-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-label-md font-label-md transition-all text-on-surface-variant hover:bg-surface-container hover:text-primary" data-target="tracking" onclick="switchTab('tracking')">
+<span class="material-symbols-outlined text-[20px]">local_shipping</span>
+            Order Tracking
+          </button>
+<button class="tab-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-label-md font-label-md transition-all text-on-surface-variant hover:bg-surface-container hover:text-primary" data-target="wishlist" onclick="switchTab('wishlist')">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+            Wishlist
+          </button>
+<button class="tab-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-label-md font-label-md transition-all text-on-surface-variant hover:bg-surface-container hover:text-primary" data-target="addresses" onclick="switchTab('addresses')">
+<span class="material-symbols-outlined text-[20px]">home</span>
+            Saved Addresses
+          </button>
+<button class="tab-btn w-full flex items-center gap-3 px-3 py-2.5 rounded text-label-md font-label-md transition-all text-on-surface-variant hover:bg-surface-container hover:text-primary" data-target="settings" onclick="switchTab('settings')">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+            Account Settings
+          </button>
+<div class="pt-space-md mt-space-md border-t border-outline/10">
+<a class="w-full flex items-center gap-3 px-3 py-2.5 rounded text-label-md font-label-md text-error hover:bg-error-container/20 transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+              Logout
+            </a>
+</div>
+</nav>
+</aside>
+<!-- Main Content Container -->
+<div class="lg:col-span-3 space-y-space-lg">
+<!-- TAB 1: Profile Details -->
+<div class="tab-content bg-surface-container-low border border-outline/20 p-space-xl rounded-lg" id="tab-profile">
+<div class="flex justify-between items-center mb-space-lg pb-space-md border-b border-outline/10">
+<div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Personal Information</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Update your personal details and contact information.</p>
+</div>
+<button class="bg-primary text-on-primary px-4 py-2 rounded text-label-md font-label-md hover:bg-secondary transition-all">Save Changes</button>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-1">
+<label class="text-label-sm font-label-sm text-on-surface-variant">Full Name</label>
+<input class="w-full bg-surface border border-outline/40 rounded px-3 py-2 text-body-md font-body-md focus:border-primary focus:ring-0" type="text" value="Zahra Al-Mansoori">
+</div>
+<div class="space-y-1">
+<label class="text-label-sm font-label-sm text-on-surface-variant">Email Address</label>
+<input class="w-full bg-surface border border-outline/40 rounded px-3 py-2 text-body-md font-body-md focus:border-primary focus:ring-0" type="email" value="zahra.m@example.com">
+</div>
+<div class="space-y-1">
+<label class="text-label-sm font-label-sm text-on-surface-variant">Phone Number</label>
+<input class="w-full bg-surface border border-outline/40 rounded px-3 py-2 text-body-md font-body-md focus:border-primary focus:ring-0" type="tel" value="+971 50 123 4567">
+</div>
+<div class="space-y-1">
+<label class="text-label-sm font-label-sm text-on-surface-variant">Preferred Currency</label>
+<select class="w-full bg-surface border border-outline/40 rounded px-3 py-2 text-body-md font-body-md focus:border-primary focus:ring-0">
+<option>USD ($)</option>
+<option>AED (د.إ)</option>
+<option>EUR (€)</option>
+<option>GBP (£)</option>
+</select>
+</div>
+<div class="md:col-span-2 space-y-1 mt-4">
+<label class="text-label-sm font-label-sm text-on-surface-variant">Default Shipping Address</label>
+<textarea class="w-full bg-surface border border-outline/40 rounded px-3 py-2 text-body-md font-body-md focus:border-primary focus:ring-0" rows="3">Villa 42, Al Wasl Road, Jumeirah 1, Dubai, United Arab Emirates</textarea>
+</div>
+</form>
+</div>
+<!-- TAB 2: My Orders -->
+<div class="tab-content hidden space-y-6" id="tab-orders">
+<div class="bg-surface-container-low border border-outline/20 p-space-lg rounded-lg">
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-4 pb-4 border-b border-outline/10">
+<div>
+<span class="text-label-sm font-label-sm text-secondary font-bold uppercase tracking-wider">Order #1008</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Placed on October 24, 2026</h3>
+</div>
+<div class="flex items-center gap-3">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded text-label-sm font-label-sm">Shipped</span>
+<button class="border border-primary text-primary px-3 py-1 rounded text-label-sm font-label-sm hover:bg-primary hover:text-on-primary transition-all" onclick="switchTab('tracking')">Live Tracking</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+<div class="flex items-center gap-4 md:col-span-2">
+<div class="w-16 h-20 bg-surface-variant rounded overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="An editorial close-up shot of a luxury silk modest abaya in deep emerald green, displayed gracefully against a warm ivory minimalist background with soft directional studio lighting emphasizing the refined fabric texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2z_72NIM1ZTiExj3us5O2IOuOk533a5Dy93N5l1KBrC3RNBYHnWumV3vMgOQPAAeZJDMAit_reywBbybMuZ5jQr0YR16c2ChLxrWc36tw2M1LUIx9qq48RB7CZnC8Ur4F2geKOVWrurlm3rKM-v4tq3tMbqs9E-1r2MM917I-TM4OsRCfVgJwf_Kda1V9fX1cnU7X-Lb8CbtOMch-wNqRxeVlzSoO8s76fe-jOnUR">
+</div>
+<div>
+<h4 class="text-label-md font-label-md font-bold text-on-surface">Ethereal Silk Layered Abaya</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Size: M | Color: Emerald | Qty: 1</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">+ 1 more item</p>
+</div>
+</div>
+<div class="text-left md:text-right">
+<span class="text-body-sm font-body-sm text-on-surface-variant">Total Amount</span>
+<div class="text-headline-sm font-headline-sm text-on-surface">$340.00</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low border border-outline/20 p-space-lg rounded-lg">
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-4 pb-4 border-b border-outline/10">
+<div>
+<span class="text-label-sm font-label-sm text-outline font-bold uppercase tracking-wider">Order #1007</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Placed on September 15, 2026</h3>
+</div>
+<div class="flex items-center gap-3">
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded text-label-sm font-label-sm">Delivered</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+<div class="flex items-center gap-4 md:col-span-2">
+<div class="w-16 h-20 bg-surface-variant rounded overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A stylish flat-lay composition of a cashmere modest maxi dress in warm beige, elegantly styled with minimal gold accessories against an ivory background, captured with clean commercial lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUCuWGNobRWlIW78pQ8DUBJDIb4VKzEfPEyPzvaDL9udJI3NHn7IX8-uRWGaorwe1l4Y4zBRtxFuoepGnBzIRaKYMOZ8dnjgss0G60t863fv7M9Yh7aj9lbKJBqhnuW_He7dFGWnrSReCXESk-Em9qmewV88V5eRQ06XNNTvzlyMX8g6DOqWeGIkguo5SJDWO_zUTcw1V2PEZYbIwNgBFecFtlGeY_9bl-Oo8yV5zK">
+</div>
+<div>
+<h4 class="text-label-md font-label-md font-bold text-on-surface">Cashmere Modest Maxi Dress</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Size: S | Color: Warm Sand | Qty: 1</p>
+</div>
+</div>
+<div class="text-left md:text-right">
+<span class="text-body-sm font-body-sm text-on-surface-variant">Total Amount</span>
+<div class="text-headline-sm font-headline-sm text-on-surface">$210.00</div>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 3: Order Tracking -->
+<div class="tab-content hidden space-y-6" id="tab-tracking">
+<div class="bg-surface-container-low border border-outline/20 p-space-xl rounded-lg">
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-space-lg pb-space-md border-b border-outline/10">
+<div>
+<span class="text-label-sm font-label-sm text-secondary font-bold uppercase tracking-wider">Tracking Order #1008</span>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Estimated Delivery: October 28, 2026</h2>
+</div>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded text-label-sm font-label-sm font-bold">Shipped</span>
+</div>
+<!-- Timeline Progress Steps -->
+<div class="py-space-md">
+<div class="relative flex flex-col md:flex-row justify-between items-start md:items-center gap-8 md:gap-0">
+<!-- Connecting line for desktop -->
+<div class="hidden md:block absolute top-4 left-0 right-0 h-0.5 bg-outline/20 z-0"></div>
+<!-- Step 1: Placed -->
+<div class="relative z-10 flex md:flex-col items-center gap-4 md:gap-2 text-left md:text-center">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-label-sm">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div>
+<div class="text-label-md font-label-md font-bold text-on-surface">Order Placed</div>
+<div class="text-body-sm font-body-sm text-on-surface-variant">Oct 24, 10:30 AM</div>
+</div>
+</div>
+<!-- Step 2: Processing -->
+<div class="relative z-10 flex md:flex-col items-center gap-4 md:gap-2 text-left md:text-center">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-label-sm">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div>
+<div class="text-label-md font-label-md font-bold text-on-surface">Processing</div>
+<div class="text-body-sm font-body-sm text-on-surface-variant">Oct 25, 09:15 AM</div>
+</div>
+</div>
+<!-- Step 3: Shipped (Active) -->
+<div class="relative z-10 flex md:flex-col items-center gap-4 md:gap-2 text-left md:text-center">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold text-label-sm ring-4 ring-secondary-container">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span>
+</div>
+<div>
+<div class="text-label-md font-label-md font-bold text-secondary">Shipped</div>
+<div class="text-body-sm font-body-sm text-on-surface-variant">Oct 26, 02:45 PM</div>
+</div>
+</div>
+<!-- Step 4: Out for Delivery -->
+<div class="relative z-10 flex md:flex-col items-center gap-4 md:gap-2 text-left md:text-center">
+<div class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-bold text-label-sm">
+                    4
+                  </div>
+<div>
+<div class="text-label-md font-label-md text-on-surface-variant">Out for Delivery</div>
+<div class="text-body-sm font-body-sm text-outline">Pending</div>
+</div>
+</div>
+<!-- Step 5: Delivered -->
+<div class="relative z-10 flex md:flex-col items-center gap-4 md:gap-2 text-left md:text-center">
+<div class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-bold text-label-sm">
+                    5
+                  </div>
+<div>
+<div class="text-label-md font-label-md text-on-surface-variant">Delivered</div>
+<div class="text-body-sm font-body-sm text-outline">Pending</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-lg p-space-md bg-surface border border-outline/10 rounded flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+<div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Courier Partner: DHL Express</span>
+<p class="text-label-md font-label-md font-bold text-on-surface mt-1">Waybill # DXB-998273461</p>
+</div>
+<button class="bg-primary text-on-primary px-4 py-2 rounded text-label-md font-label-md hover:bg-secondary transition-all">Track on Courier Site</button>
+</div>
+</div>
+</div>
+<!-- TAB 4: Wishlist -->
+<div class="tab-content hidden space-y-6" id="tab-wishlist">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<!-- Wishlist Card 1 -->
+<div class="bg-surface-container-low border border-outline/20 rounded-lg overflow-hidden group">
+<div class="relative h-64 bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An editorial full-length photograph of a minimalist satin modest kaftan in champagne beige, showcased in a sunlit architectural studio with warm ivory tones and luxurious minimalist styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD15GZ6oh5397mUm1ce9thYxT0SAzE9nJoQKI59V4T68rq7A1oGy46ooFk2nIwabsH3OhBqb7zEwJkIlbUvQb-yhhtdE_lbCUWq9rFCxWZ7ob9AqS5p2GLoxPDgpQ1KHJ2pYUgbMaBvNACrTCChIVCOcglawBF-XbLf8R9LBQhZCSsIeYyw8aSo8wsIw1FhyFluD7eQ7t8UCkCKzWkkZCaixJhEao887tTjwLHKSO0B">
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 backdrop-blur flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="p-space-md">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Pleated Georgette Kaftan</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-4">$285.00</p>
+<button class="w-full bg-primary text-on-primary py-2.5 rounded text-label-md font-label-md hover:bg-secondary transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+                  Add to Cart
+                </button>
+</div>
+</div>
+<!-- Wishlist Card 2 -->
+<div class="bg-surface-container-low border border-outline/20 rounded-lg overflow-hidden group">
+<div class="relative h-64 bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean editorial image of a contemporary modest two-piece trouser set in soft taupe wool, presented against an unadorned ivory wall with refined low-contrast lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBulRJbijfkI2jlHoAV6_9tZwmnPF3BF3x1NuTf14X6vs56sQjDqO0TljXhohHv1TEL_trQwoK5rqZpIosILjgkwLVzjqJqyv6tpncnK45CtY7SmoWaONCcletVG9CI5HsknnDZwM72bE0KBxsrSZidrri0rt76yQL2HYh3eSTIajoKIGRoMo7a_3jnxi5OcR-ASXE0sgoaZKpu2WbQEz3pmthXR0pw_AvlSUPSvSs2">
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 backdrop-blur flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="p-space-md">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Tailored Modest Trouser Set</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-4">$310.00</p>
+<button class="w-full bg-primary text-on-primary py-2.5 rounded text-label-md font-label-md hover:bg-secondary transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+                  Add to Cart
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 5: Saved Addresses -->
+<div class="tab-content hidden space-y-6" id="tab-addresses">
+<div class="flex justify-between items-center">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Saved Delivery Addresses</h2>
+<button class="bg-primary text-on-primary px-4 py-2 rounded text-label-md font-label-md hover:bg-secondary transition-all">+ Add New Address</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container-low border border-primary/40 p-space-md rounded-lg relative">
+<span class="absolute top-4 right-4 bg-secondary-container text-on-secondary-container text-[10px] px-2 py-0.5 rounded font-bold">Default</span>
+<h3 class="text-label-md font-label-md font-bold text-on-surface mb-2">Zahra Al-Mansoori (Home)</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">Villa 42, Al Wasl Road, Jumeirah 1<br>Dubai, United Arab Emirates<br>Phone: +971 50 123 4567</p>
+<div class="mt-4 pt-3 border-t border-outline/10 flex gap-4">
+<button class="text-label-sm font-label-sm text-primary font-bold hover:underline">Edit</button>
+<button class="text-label-sm font-label-sm text-error hover:underline">Remove</button>
+</div>
+</div>
+<div class="bg-surface-container-low border border-outline/20 p-space-md rounded-lg">
+<h3 class="text-label-md font-label-md font-bold text-on-surface mb-2">Zahra Al-Mansoori (Office)</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">DIFC Gate Precinct 4, Level 3<br>Dubai, United Arab Emirates<br>Phone: +971 4 987 6543</p>
+<div class="mt-4 pt-3 border-t border-outline/10 flex gap-4">
+<button class="text-label-sm font-label-sm text-primary font-bold hover:underline">Set as Default</button>
+<button class="text-label-sm font-label-sm text-primary font-bold hover:underline">Edit</button>
+<button class="text-label-sm font-label-sm text-error hover:underline">Remove</button>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 6: Account Settings -->
+<div class="tab-content hidden space-y-6" id="tab-settings">
+<div class="bg-surface-container-low border border-outline/20 p-space-xl rounded-lg space-y-6">
+<h2 class="text-headline-sm font-headline-sm text-on-surface pb-3 border-b border-outline/10">Security &amp; Preferences</h2>
+<div class="space-y-4">
+<h3 class="text-label-md font-label-md font-bold text-on-surface">Change Password</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<input class="bg-surface border border-outline/40 rounded px-3 py-2 text-body-md font-body-md focus:border-primary" placeholder="Current Password" type="password">
+<input class="bg-surface border border-outline/40 rounded px-3 py-2 text-body-md font-body-md focus:border-primary" placeholder="New Password" type="password">
+</div>
+<button class="bg-primary text-on-primary px-4 py-2 rounded text-label-md font-label-md hover:bg-secondary transition-all">Update Password</button>
+</div>
+<div class="pt-6 border-t border-outline/10 space-y-4">
+<h3 class="text-label-md font-label-md font-bold text-on-surface">Email Notifications</h3>
+<div class="space-y-2">
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="rounded border-outline text-primary focus:ring-0" type="checkbox">
+<span class="text-body-md font-body-md text-on-surface">Order status updates and shipping notifications</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="rounded border-outline text-primary focus:ring-0" type="checkbox">
+<span class="text-body-md font-body-md text-on-surface">Exclusive new modest collection launches and private sales</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="bg-surface-container dark:bg-surface-container-high w-full mt-20">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-gutter py-space-xl max-w-7xl mx-auto gap-space-lg">
+<div class="text-center md:text-left">
+<a class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary tracking-wider" href="#">ZEHRA MODEST</a>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-2">© 2026 ZEHRA MODEST. All Rights Reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Privacy Policy</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Terms of Service</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Shipping &amp; Returns</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+<!-- Client-side Tab Switching Script -->
+<script>
+    function switchTab(tabId) {
+      // Hide all tabs
+      const tabs = document.querySelectorAll('.tab-content');
+      tabs.forEach(tab => tab.classList.add('hidden'));
+
+      // Show target tab
+      const targetTab = document.getElementById('tab-' + tabId);
+      if (targetTab) {
+        targetTab.classList.remove('hidden');
+      }
+
+      // Update active state on sidebar buttons
+      const buttons = document.querySelectorAll('#account-nav .tab-btn');
+      buttons.forEach(btn => {
+        if (btn.getAttribute('data-target') === tabId) {
+          btn.classList.add('text-primary', 'bg-surface-container-high', 'font-bold');
+          btn.classList.remove('text-on-surface-variant', 'hover:bg-surface-container', 'hover:text-primary');
+        } else {
+          btn.classList.remove('text-primary', 'bg-surface-container-high', 'font-bold');
+          btn.classList.add('text-on-surface-variant', 'hover:bg-surface-container', 'hover:text-primary');
+        }
+      });
+    }
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+
+
+</body></html>

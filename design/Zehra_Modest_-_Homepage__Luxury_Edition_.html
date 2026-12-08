@@ -1,0 +1,364 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ZEHRA MODEST</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-fixed-dim": "#e0c298",
+            "surface-container": "#f0ede9",
+            "tertiary-container": "#221a13",
+            "outline": "#747878",
+            "on-primary-fixed": "#1c1b1b",
+            "primary": "#000000",
+            "error-container": "#ffdad6",
+            "error": "#ba1a1a",
+            "surface-container-low": "#f6f3ef",
+            "primary-fixed": "#e5e2e1",
+            "inverse-on-surface": "#f3f0ec",
+            "on-primary": "#ffffff",
+            "surface-dim": "#dcdad6",
+            "tertiary-fixed-dim": "#d3c4b8",
+            "tertiary-fixed": "#f0e0d3",
+            "on-tertiary-fixed": "#221a13",
+            "surface-bright": "#fcf9f5",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#444748",
+            "surface-tint": "#5f5e5e",
+            "surface": "#fcf9f5",
+            "on-primary-fixed-variant": "#474746",
+            "on-tertiary-container": "#8e8277",
+            "secondary-fixed": "#fedeb2",
+            "secondary": "#725b38",
+            "on-surface": "#1c1c1a",
+            "secondary-container": "#fedeb2",
+            "on-secondary-container": "#78603e",
+            "on-tertiary-fixed-variant": "#4f453c",
+            "primary-container": "#1c1b1b",
+            "on-error": "#ffffff",
+            "surface-container-high": "#ebe8e4",
+            "outline-variant": "#c4c7c7",
+            "background": "#fcf9f5",
+            "on-tertiary": "#ffffff",
+            "surface-container-highest": "#e5e2de",
+            "on-background": "#1c1c1a",
+            "inverse-primary": "#c8c6c5",
+            "tertiary": "#000000",
+            "on-secondary-fixed-variant": "#584323",
+            "on-primary-container": "#858383",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary-fixed": "#281800",
+            "inverse-surface": "#31302e",
+            "surface-variant": "#e5e2de",
+            "primary-fixed-dim": "#c8c6c5",
+            "on-error-container": "#93000a"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xl": "3rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "body-lg": ["Poppins"],
+            "headline-md": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-sm": ["Playfair Display"],
+            "body-sm": ["Poppins"],
+            "label-sm": ["Poppins"],
+            "headline-xl-mobile": ["Playfair Display"],
+            "label-md": ["Poppins"],
+            "headline-xl": ["Playfair Display"],
+            "body-md": ["Poppins"],
+            "headline-lg": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-xl-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+            "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-secondary-fixed">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 bg-surface dark:bg-inverse-surface border-b border-outline/20">
+<div class="flex justify-between items-center w-full px-gutter py-space-md max-w-7xl mx-auto">
+<div class="flex items-center gap-space-xl">
+<a class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary tracking-wider" href="#"><img alt="ZEHRA MODEST Logo" class="h-20 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA682DVBHojZVhZp0l7E1wqZ2uWhZ3UBMxzY8dQaUx3vqQIPeSudJhRnk1CIZx6fOOy8vGoi0JZ3QDLzKPNv0WWZ9jHG2QkxyrbMrKADZPHq9LFcYdykcujJmgbR_MQ0iYu5fr1CqmCId-Ln6xCp7LD8-5bV54G-5pH9IYE8Q3iQPKNNnJpxn7PEYzUORvvAXl7Ttg7IyImzrRW--UbBxuFIDeC6DGQbfQfC8qpMah91uPlQL3LYIMOQA"></a>
+<nav class="hidden md:flex items-center gap-space-lg">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 text-label-md font-label-md transition-all duration-200" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary text-label-md font-label-md transition-all duration-200" href="#">Shop</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary text-label-md font-label-md transition-all duration-200" href="#">Categories</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary text-label-md font-label-md transition-all duration-200" href="#">About</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary text-label-md font-label-md transition-all duration-200" href="#">Contact</a>
+</nav>
+</div>
+<div class="flex items-center gap-space-md">
+<button aria-label="Currency Exchange" class="text-on-surface-variant hover:text-primary transition-colors p-2">
+<span class="material-symbols-outlined">currency_exchange</span>
+</button>
+<button aria-label="Search" class="text-on-surface-variant hover:text-primary transition-colors p-2">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button aria-label="Shopping Bag" class="text-on-surface-variant hover:text-primary transition-colors p-2 relative">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<main class="w-full">
+<section class="max-w-7xl mx-auto px-gutter py-space-xl">
+<div class="relative bg-surface-container rounded-lg overflow-hidden flex flex-col md:flex-row items-center justify-between min-h-[500px]">
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-high/90 via-surface-container/60 to-transparent z-10 md:w-2/3"></div>
+<div class="relative z-20 p-space-xl md:w-1/2 flex flex-col items-start gap-space-md">
+<h1 class="text-headline-lg-mobile md:text-headline-xl font-headline-xl text-primary">Elegance in Modesty</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-md">Discover premium hijabs, niqabs and more at ZEHRA MODEST.</p>
+<button class="mt-space-sm bg-primary text-on-primary px-6 py-3 rounded-lg font-label-md tracking-wider hover:opacity-90 transition-opacity flex items-center gap-space-sm">
+<span>Shop Now</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="absolute inset-0 md:relative md:w-1/2 h-full min-h-[400px]">
+<img class="w-full h-full object-cover" data-alt="Luxury modest fashion hero banner featuring elegant draping of taupe and black chiffon hijabs on a minimalist mannequin and styled flat lay, warm ivory and soft gold aesthetic, high-end commercial fashion photography, zero human faces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDc345E-15fClxkCZzAKruj8rV5sTkhNOUVQPXRABLT9EUwGdDYJCWpBZRfY2YOVSbOF4Fl4umfUrGQcqqLqdRFWJ5EfH_P3GGnc8FMfdxjEHFY383dJ0VNL_xM4BZkKUPxKfLUQFcRfL2mFOU51yavR5osHGyCPv9YYD_-Ml34rzEF_ZxJUPbEF5AjPzwaVfkyNHkxJlzzflBtrSo_y3DIW40WJ9j3EOUAhMp0WCps">
+</div>
+</div>
+</section>
+<!-- Value Proposition Bar -->
+<section class="max-w-7xl mx-auto px-gutter py-space-md">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md bg-surface-container-low p-space-lg rounded-lg border border-outline/10">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-3xl text-secondary">local_shipping</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Free Shipping</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">On orders above ₹999</p>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-3xl text-secondary">verified_user</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Secure Payments</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">100% Secure Checkout</p>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-3xl text-secondary">support_agent</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">24/7 Support</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">We're here to help</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Collections Section -->
+<section class="max-w-7xl mx-auto px-gutter py-space-xl">
+<div class="text-center mb-space-xl">
+<h2 class="text-headline-lg font-headline-lg text-primary mb-space-xs">Our Collections</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant">Modest Fashion. Timeless Beauty.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md">
+<a class="group relative rounded-lg overflow-hidden bg-surface-container aspect-[3/4] flex flex-col justify-end p-space-md" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="A sophisticated editorial fashion portrait of a modest woman wearing an exquisite taupe hijab, showcasing smooth draping and refined styling. The background features a minimalist neutral tone with warm ivory and champagne lighting. The aesthetic is clean, luxurious, and peaceful, highlighting high-end modest clothing craftsmanship with detailed fabric folds." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZnpEL-Qt68JrLGS60fsBnZ4xMyN-jMXpjXZbUyb7CUOPx0kChr_KvcNtU2M6RP-7uPCSOD4jOk-7P3SQ-GXWmr0i1qpuoFejTP267GzmsUyT4qMelm5Rg-XU3pVRH3DWk1BKCelXPuIniTWwDZbJZPFFTrdn6fF4y4quVTKrG9xYVm8zlNrbwDGn9W5pVw5TFR9hpapeNCJeRVsR_kFsXMQCXyVAPIFIgKmR1DMxl')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<span class="relative z-10 text-on-primary font-headline-sm text-headline-sm text-center">Hijabs</span>
+</a>
+<a class="group relative rounded-lg overflow-hidden bg-surface-container aspect-[3/4] flex flex-col justify-end p-space-md" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="An elegant minimalist fashion shot highlighting a premium black niqab against a warm cream backdrop. The lighting is soft and diffused, accentuating the fine texture of the breathable fabric. The overall mood is graceful, serene, and sophisticated, reflecting modern modest fashion standards." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCq4cfn_Huk9I-9GQeCxriMJwm5Mx2-iK7rvTXHQpIhcyT4Avnshg4KNVuAESUYSNtJgkQkfF6eHDXvCNq2YSWoTIDvH6U1TJVJ48giPp9FKRRiK8IfgfsxJkZeumyybT5JLy7nXAqGPZX6Ghi2u0eHWjQ5fz4NzAM-nIuiFs3OpTOWKs3gWtZaNaGGQWaof0cLeiIMChDvJmrBxgYAC_5nP25Xpw0m5Ueol_zTK4IR')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<span class="relative z-10 text-on-primary font-headline-sm text-headline-sm text-center">Niqabs</span>
+</a>
+<a class="group relative rounded-lg overflow-hidden bg-surface-container aspect-[3/4] flex flex-col justify-end p-space-md" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="A delicate display of soft beige stoles and scarves draped artfully on a warm ivory surface. The lighting creates gentle highlights on the smooth satin and chiffon textures. The composition is clean, airy, and luxurious, evoking an atmosphere of calm elegance." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDm44eKTci-nWJsTOxX2SEdBQFPhxS-nVfJaPx-8gjduDULduvx2B5jvKXoHSRW3YqmW3n_7nc72pxQhYF7s2B4uXpNOoI0bqp8Kby7bdncXaMexD1T_kr4pEt_5rqcXF2gI_GUSt-DpyjM_A1P-su_Q7_T-r1tw6Q4kHs1uNltzr2KzfEgq51VJDVIjNH15g9R2pTGeq9s0-7whDAvbmgKqyZt6XCu2TmqbDplTAYP')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<span class="relative z-10 text-on-primary font-headline-sm text-headline-sm text-center">Stoles &amp; Scarves</span>
+</a>
+<a class="group relative rounded-lg overflow-hidden bg-surface-container aspect-[3/4] flex flex-col justify-end p-space-md" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="A flat lay arrangement of luxury modest fashion accessories including pins, underscarves, and gold-accented brooches on a champagne beige background. The editorial lighting is crisp and modern, featuring deep black and warm gold tones for a high-end luxury feel." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAL28W7QHw1D1sew3SdcYGrGcAB1k9Pw0VOnSTofQSUfCk27yht7zeN4Q5fCzgKgk_2Onn8ArzBe_ie5gLZgBar0YiI7nZqfLRLIdu4o_bHxspJUtI0Z1DzEf3w4tgP26caSgFVhW-DqEqZdfi0BVIudM4bvlfGj-w2MN4K0U6g-TPv2voJVTPu3V1yXgN3mSaJs7pDNEObpKNw84Kd9dBGbn7_n0HzZ-04BbTfowOf')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<span class="relative z-10 text-on-primary font-headline-sm text-headline-sm text-center">Accessories</span>
+</a>
+</div>
+</section>
+<!-- New Arrivals Banner -->
+<section class="max-w-7xl mx-auto px-gutter py-space-lg">
+<div class="relative bg-surface-container-high rounded-lg overflow-hidden p-space-xl flex flex-col md:flex-row items-center justify-between">
+<div class="max-w-xl z-10">
+<span class="text-secondary font-label-md uppercase tracking-wider mb-space-xs block">New Season</span>
+<h2 class="text-headline-lg font-headline-lg text-primary mb-space-sm">New Arrivals</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-space-lg">Step into elegance with our latest curated drops designed for the modern modest woman.</p>
+<a class="inline-flex items-center gap-space-sm bg-primary text-on-primary px-6 py-3 rounded-lg font-label-md tracking-wider hover:opacity-90 transition-opacity" href="#">
+<span>Explore Collection</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="mt-space-lg md:mt-0 w-full md:w-1/2 flex justify-end">
+<div class="grid grid-cols-2 gap-space-sm w-full max-w-md">
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of folded chiffon fabrics in neutral tones of champagne and warm ivory, illuminated by soft natural light. The texture is silky and luxurious, shot in a minimalist studio setting with a clean, elegant aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCV1pxN7DmnrEKNYcs8URJv0OO8rvAfnG54PqAKldTmG-OE0nyphHHMD4KpaRIAodaabcC9fcUGIwttWm3IsxdYec1AWH67iP--IiOS9mtYpPRVZ5JXONiyeFYb5FRtxYKoUPmmOlmRm_KuDcW5s6tgb3stSIEUXiRVTulnEAX_5-B60dbn9yQQkv4J4jbcCvyOQzuXW2RvNuUNhiUsj5zExY1qABL7PxMlRJbo218A">
+</div>
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="An aesthetic arrangement of deep black modest apparel fabrics, neatly folded and stacked with subtle lighting casting gentle contours. The overall visual style is clean, modern, and minimalist, emphasizing high-end craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjgz3yX85U7nZZfQcEDouSj-A9-r587qrJcIKjcXtDEzC1txbgS0OhR4SpRnKTNenl28dY4AZdTcXHtXTh-EZ-UG2Gme_F9ZKog0gy4flaJhN5DgHyBszozQ6tE3CIR5QYsCcAigZaxqHfc7XH9CBnicfWye2jKN8Rz5BO8BRCvTpYWWBP9O4d3Rxf6-y2q0tZZlFAA7wFAxcskuWFLc98dsYCQmsAVsqe3riz1dka">
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Best Sellers Section -->
+<section class="max-w-7xl mx-auto px-gutter py-space-xl">
+<div class="flex justify-between items-end mb-space-xl">
+<div>
+<h2 class="text-headline-lg font-headline-lg text-primary mb-space-xs">Best Sellers</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant">Our most loved pieces by discerning customers</p>
+</div>
+<a class="text-primary font-label-md hover:underline flex items-center gap-space-xs" href="#">
+<span>View All</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-space-md">
+<!-- Product Card 1 -->
+<div class="group bg-surface rounded-lg border border-outline/20 overflow-hidden flex flex-col justify-between">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container">
+<div class="absolute top-2 left-2 z-10 bg-primary text-on-primary text-body-sm px-2 py-1 rounded">25% OFF</div>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Professional mannequin display of a classic black chiffon hijab, zero human faces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjgz3yX85U7nZZfQcEDouSj-A9-r587qrJcIKjcXtDEzC1txbgS0OhR4SpRnKTNenl28dY4AZdTcXHtXTh-EZ-UG2Gme_F9ZKog0gy4flaJhN5DgHyBszozQ6tE3CIR5QYsCcAigZaxqHfc7XH9CBnicfWye2jKN8Rz5BO8BRCvTpYWWBP9O4d3Rxf6-y2q0tZZlFAA7wFAxcskuWFLc98dsYCQmsAVsqe3riz1dka">
+<button aria-label="Add to wishlist" class="absolute bottom-3 right-3 bg-surface p-2 rounded-full shadow-md text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-1 text-secondary text-xs">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="text-on-surface-variant ml-1">4.8</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Classic Black Hijab</h3>
+<div class="flex items-center gap-space-sm mt-space-xs">
+<span class="font-bold text-primary">₹299</span>
+<span class="text-on-surface-variant line-through text-body-sm">₹399</span>
+</div>
+<button class="mt-space-sm w-full bg-primary text-on-primary py-2 rounded-lg font-label-md hover:opacity-90 transition-opacity">Add to Cart</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group bg-surface rounded-lg border border-outline/20 overflow-hidden flex flex-col justify-between">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Professional mannequin display of a beige chiffon hijab, zero human faces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZnpEL-Qt68JrLGS60fsBnZ4xMyN-jMXpjXZbUyb7CUOPx0kChr_KvcNtU2M6RP-7uPCSOD4jOk-7P3SQ-GXWmr0i1qpuoFejTP267GzmsUyT4qMelm5Rg-XU3pVRH3DWk1BKCelXPuIniTWwDZbJZPFFTrdn6fF4y4quVTKrG9xYVm8zlNrbwDGn9W5pVw5TFR9hpapeNCJeRVsR_kFsXMQCXyVAPIFIgKmR1DMxl">
+<button aria-label="Add to wishlist" class="absolute bottom-3 right-3 bg-surface p-2 rounded-full shadow-md text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-1 text-secondary text-xs">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface-variant ml-1">4.9</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Beige Chiffon Hijab</h3>
+<div class="flex items-center gap-space-sm mt-space-xs">
+<span class="font-bold text-primary">₹349</span>
+</div>
+<button class="mt-space-sm w-full bg-primary text-on-primary py-2 rounded-lg font-label-md hover:opacity-90 transition-opacity">Add to Cart</button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group bg-surface rounded-lg border border-outline/20 overflow-hidden flex flex-col justify-between">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Professional mannequin display of a georgette hijab in mocha brown, zero human faces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm44eKTci-nWJsTOxX2SEdBQFPhxS-nVfJaPx-8gjduDULduvx2B5jvKXoHSRW3YqmW3n_7nc72pxQhYF7s2B4uXpNOoI0bqp8Kby7bdncXaMexD1T_kr4pEt_5rqcXF2gI_GUSt-DpyjM_A1P-su_Q7_T-r1tw6Q4kHs1uNltzr2KzfEgq51VJDVIjNH15g9R2pTGeq9s0-7whDAvbmgKqyZt6XCu2TmqbDplTAYP">
+<button aria-label="Add to wishlist" class="absolute bottom-3 right-3 bg-surface p-2 rounded-full shadow-md text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-1 text-secondary text-xs">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface-variant ml-1">4.7</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Georgette Hijab</h3>
+<div class="flex items-center gap-space-sm mt-space-xs">
+<span class="font-bold text-primary">₹349</span>
+</div>
+<button class="mt-space-sm w-full bg-primary text-on-primary py-2 rounded-lg font-label-md hover:opacity-90 transition-opacity">Add to Cart</button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group bg-surface rounded-lg border border-outline/20 overflow-hidden flex flex-col justify-between">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Professional mannequin display of a modal hijab in warm ivory tone, zero human faces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZnpEL-Qt68JrLGS60fsBnZ4xMyN-jMXpjXZbUyb7CUOPx0kChr_KvcNtU2M6RP-7uPCSOD4jOk-7P3SQ-GXWmr0i1qpuoFejTP267GzmsUyT4qMelm5Rg-XU3pVRH3DWk1BKCelXPuIniTWwDZbJZPFFTrdn6fF4y4quVTKrG9xYVm8zlNrbwDGn9W5pVw5TFR9hpapeNCJeRVsR_kFsXMQCXyVAPIFIgKmR1DMxl">
+<button aria-label="Add to wishlist" class="absolute bottom-3 right-3 bg-surface p-2 rounded-full shadow-md text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-1 text-secondary text-xs">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface-variant ml-1">5.0</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Modal Hijab</h3>
+<div class="flex items-center gap-space-sm mt-space-xs">
+<span class="font-bold text-primary">₹399</span>
+</div>
+<button class="mt-space-sm w-full bg-primary text-on-primary py-2 rounded-lg font-label-md hover:opacity-90 transition-opacity">Add to Cart</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-high border-t border-outline/20 mt-space-xl">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-gutter py-space-xl max-w-7xl mx-auto gap-space-lg">
+<div class="flex flex-col items-center md:items-start gap-space-xs">
+<span class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary tracking-wider">ZEHRA MODEST</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant">© 2026 ZEHRA MODEST. All Rights Reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-space-lg">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary text-body-sm font-body-sm transition-all duration-200" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary text-body-sm font-body-sm transition-all duration-200" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary text-body-sm font-body-sm transition-all duration-200" href="#">Shipping &amp; Returns</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary text-body-sm font-body-sm transition-all duration-200" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+
+
+</body></html>

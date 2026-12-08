@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ZEHRA MODEST Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Poppins:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "secondary-fixed-dim": "#e0c298",
+              "surface-container": "#f0ede9",
+              "tertiary-container": "#221a13",
+              "outline": "#747878",
+              "on-primary-fixed": "#1c1b1b",
+              "primary": "#000000",
+              "error-container": "#ffdad6",
+              "error": "#ba1a1a",
+              "surface-container-low": "#f6f3ef",
+              "primary-fixed": "#e5e2e1",
+              "inverse-on-surface": "#f3f0ec",
+              "on-primary": "#ffffff",
+              "surface-dim": "#dcdad6",
+              "tertiary-fixed-dim": "#d3c4b8",
+              "tertiary-fixed": "#f0e0d3",
+              "on-tertiary-fixed": "#221a13",
+              "surface-bright": "#fcf9f5",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#444748",
+              "surface-tint": "#5f5e5e",
+              "surface": "#fcf9f5",
+              "on-primary-fixed-variant": "#474746",
+              "on-tertiary-container": "#8e8277",
+              "secondary-fixed": "#fedeb2",
+              "secondary": "#725b38",
+              "on-surface": "#1c1c1a",
+              "secondary-container": "#fedeb2",
+              "on-secondary-container": "#78603e",
+              "on-tertiary-fixed-variant": "#4f453c",
+              "primary-container": "#1c1b1b",
+              "on-error": "#ffffff",
+              "surface-container-high": "#ebe8e4",
+              "outline-variant": "#c4c7c7",
+              "background": "#fcf9f5",
+              "on-tertiary": "#ffffff",
+              "surface-container-highest": "#e5e2de",
+              "on-background": "#1c1c1a",
+              "inverse-primary": "#c8c6c5",
+              "tertiary": "#000000",
+              "on-secondary-fixed-variant": "#584323",
+              "on-primary-container": "#858383",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#281800",
+              "inverse-surface": "#31302e",
+              "surface-variant": "#e5e2de",
+              "primary-fixed-dim": "#c8c6c5",
+              "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.125rem",
+              "lg": "0.25rem",
+              "xl": "0.5rem",
+              "full": "0.75rem"
+            },
+            "spacing": {
+              "space-md": "1rem",
+              "space-xs": "0.25rem",
+              "gutter": "1.5rem",
+              "space-sm": "0.5rem",
+              "space-xl": "3rem",
+              "space-lg": "1.5rem",
+              "margin": "2rem"
+            },
+            "fontFamily": {
+              "body-lg": ["Poppins"],
+              "headline-md": ["Playfair Display"],
+              "headline-lg-mobile": ["Playfair Display"],
+              "headline-sm": ["Playfair Display"],
+              "body-sm": ["Poppins"],
+              "label-sm": ["Poppins"],
+              "headline-xl-mobile": ["Playfair Display"],
+              "label-md": ["Poppins"],
+              "headline-xl": ["Playfair Display"],
+              "body-md": ["Poppins"],
+              "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+              "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+              "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+              "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+              "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+              "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+              "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+              "headline-xl-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+              "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+              "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+              "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+              "headline-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "500"}]
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-inverse-surface border-b border-outline/20 bg-surface dark:bg-inverse-surface sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-gutter py-space-md max-w-7xl mx-auto">
+<div class="flex items-center gap-space-md">
+<a class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary flex items-center gap-2" href="#"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDozdcJY6lerHrnrA599kcwViW8nBxwpjg7A2_3JYzQKekxKiWJmLUciy8jBInx-2z1xeGaYbFTCgN1voVpYrcZ8rC03AvfiYzb5fx_C4IB-zhR14Oih3wF2SMnbpABGQh4VlsbWnLPWB3fQH0kHvoy3Mz3T-HMazBQRlSpJeRILQHHkw6FvfyZbrfmel1MNPKRarjWw0GVw723_7XuHjIq6nfES3Vc2MgQPt1Tr13dklC4layXRXmaGw" alt="Zehra Modest Logo" class="h-10 w-auto object-contain"> <span class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary">ZEHRA MODEST Admin</span></a>
+</div>
+<nav class="hidden md:flex items-center gap-space-lg font-label-md text-label-md">
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">Dashboard</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Products</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Orders</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Customers</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Banners</a>
+</nav>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-2 bg-surface-container px-3 py-1.5 rounded-full border border-outline/20">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-xs font-bold tracking-wider">AD</div>
+<span class="font-label-md text-label-md font-bold">Admin</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-7xl mx-auto px-gutter py-space-xl">
+<!-- Page Title & Quick Action -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-space-xl gap-space-md">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-primary">Dashboard Overview</h1>
+<p class="font-body-md text-on-surface-variant mt-1">Welcome back, manage your modest fashion boutique seamlessly.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="bg-primary text-on-primary px-4 py-2 rounded font-label-md flex items-center gap-2 hover:bg-primary/90 transition-all">
+<span class="material-symbols-outlined">add</span>
+                    Add Product
+                </button>
+<button class="bg-surface-container border border-outline/20 px-4 py-2 rounded font-label-md flex items-center gap-2 hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined">download</span>
+                    Export Report
+                </button>
+</div>
+</div>
+<!-- Metric Cards Bento Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg mb-space-xl">
+<!-- Total Sales -->
+<div class="bg-surface-container-low border border-outline/20 p-space-lg rounded-xl flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<span class="font-label-md text-on-surface-variant uppercase tracking-wider">Total Sales</span>
+<span class="p-2 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">payments</span>
+</span>
+</div>
+<div class="mt-4">
+<h2 class="font-headline-md text-headline-md font-bold text-primary">₹48,750</h2>
+<div class="flex items-center gap-1 mt-1 text-emerald-600 font-label-sm">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+12% from last month</span>
+</div>
+</div>
+</div>
+<!-- Total Orders -->
+<div class="bg-surface-container-low border border-outline/20 p-space-lg rounded-xl flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<span class="font-label-md text-on-surface-variant uppercase tracking-wider">Total Orders</span>
+<span class="p-2 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">shopping_bag</span>
+</span>
+</div>
+<div class="mt-4">
+<h2 class="font-headline-md text-headline-md font-bold text-primary">156</h2>
+<div class="flex items-center gap-1 mt-1 text-emerald-600 font-label-sm">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+8% from last month</span>
+</div>
+</div>
+</div>
+<!-- Pending Orders -->
+<div class="bg-surface-container-low border border-outline/20 p-space-lg rounded-xl flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<span class="font-label-md text-on-surface-variant uppercase tracking-wider">Pending Orders</span>
+<span class="p-2 bg-error-container text-on-error-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">pending_actions</span>
+</span>
+</div>
+<div class="mt-4">
+<h2 class="font-headline-md text-headline-md font-bold text-primary">23</h2>
+<div class="flex items-center gap-1 mt-1 text-on-surface-variant font-label-sm">
+<span>Requires fulfillment</span>
+</div>
+</div>
+</div>
+<!-- Total Customers -->
+<div class="bg-surface-container-low border border-outline/20 p-space-lg rounded-xl flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<span class="font-label-md text-on-surface-variant uppercase tracking-wider">Total Customers</span>
+<span class="p-2 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">group</span>
+</span>
+</div>
+<div class="mt-4">
+<h2 class="font-headline-md text-headline-md font-bold text-primary">1,248</h2>
+<div class="flex items-center gap-1 mt-1 text-emerald-600 font-label-sm">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+24 new this week</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sales Overview & Secondary Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg mb-space-xl">
+<!-- Sales Overview Chart Container -->
+<div class="lg:col-span-2 bg-surface-container-low border border-outline/20 p-space-lg rounded-xl">
+<div class="flex justify-between items-center mb-space-md">
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">Sales Overview</h3>
+<div class="flex items-center gap-2">
+<span class="text-xs text-on-surface-variant bg-surface-container px-2.5 py-1 rounded">2026 Analytics</span>
+</div>
+</div>
+<div class="h-64 flex items-end justify-between gap-2 pt-8 pb-2 px-2 border-b border-outline/20 relative">
+<!-- Simple visual line chart representation -->
+<div class="absolute inset-x-0 bottom-10 top-8 flex items-center pointer-events-none">
+<svg class="w-full h-full overflow-visible" preserveAspectRatio="none" viewBox="0 0 600 200">
+<path d="M 0 160 Q 100 120, 200 100 T 400 60 T 600 40" fill="none" stroke="#725b38" stroke-width="3"></path>
+<path d="M 0 160 Q 100 120, 200 100 T 400 60 T 600 40 L 600 200 L 0 200 Z" fill="#725b38" fill-opacity="0.08"></path>
+</svg>
+</div>
+<div class="text-xs text-on-surface-variant z-10">Jan</div>
+<div class="text-xs text-on-surface-variant z-10">Feb</div>
+<div class="text-xs text-on-surface-variant z-10">Mar</div>
+<div class="text-xs text-on-surface-variant z-10">Apr</div>
+<div class="text-xs text-on-surface-variant z-10">May</div>
+<div class="text-xs text-on-surface-variant z-10">Jun</div>
+</div>
+<div class="flex justify-between items-center mt-4 text-sm text-on-surface-variant">
+<span>Performance metrics updated in real-time</span>
+<span class="font-bold text-primary">Total YTD: ₹2,48,500</span>
+</div>
+</div>
+<!-- Quick Inventory Status -->
+<div class="bg-surface-container-low border border-outline/20 p-space-lg rounded-xl flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary mb-space-md">Inventory Health</h3>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between text-sm mb-1">
+<span class="text-on-surface-variant">Chiffon Hijabs</span>
+<span class="font-bold">84% Stocked</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[84%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-sm mb-1">
+<span class="text-on-surface-variant">Georgette Hijabs</span>
+<span class="font-bold">62% Stocked</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[62%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-sm mb-1">
+<span class="text-on-surface-variant">Luxury Satin</span>
+<span class="font-bold">38% Low Stock</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-error h-full w-[38%]"></div>
+</div>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 py-2 bg-surface-container border border-outline/20 rounded font-label-md hover:bg-surface-container-high transition-all">
+                    Manage Inventory
+                </button>
+</div>
+</div>
+<!-- Recent Orders Table Section -->
+<div class="bg-surface-container-low border border-outline/20 rounded-xl overflow-hidden mb-space-xl">
+<div class="p-space-lg border-b border-outline/20 flex justify-between items-center">
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">Recent Orders</h3>
+<a class="font-label-md text-primary font-bold hover:underline" href="#">View All →</a>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline/20 text-on-surface-variant font-label-sm bg-surface-container">
+<th class="p-4">Order ID</th>
+<th class="p-4">Customer</th>
+<th class="p-4">Amount</th>
+<th class="p-4">Status</th>
+<th class="p-4 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline/10 font-body-md">
+<tr class="hover:bg-surface-container/50 transition-all">
+<td class="p-4 font-bold">#1008</td>
+<td class="p-4">Aisha Khan</td>
+<td class="p-4 font-bold">₹699</td>
+<td class="p-4">
+<span class="px-2.5 py-1 text-xs rounded-full bg-amber-100 text-amber-800 font-bold">Pending</span>
+</td>
+<td class="p-4 text-right">
+<button class="text-on-surface-variant hover:text-primary p-1">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary p-1 ml-2">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container/50 transition-all">
+<td class="p-4 font-bold">#1007</td>
+<td class="p-4">Fatima Al-Fassi</td>
+<td class="p-4 font-bold">₹349</td>
+<td class="p-4">
+<span class="px-2.5 py-1 text-xs rounded-full bg-emerald-100 text-emerald-800 font-bold">Delivered</span>
+</td>
+<td class="p-4 text-right">
+<button class="text-on-surface-variant hover:text-primary p-1">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary p-1 ml-2">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container/50 transition-all">
+<td class="p-4 font-bold">#1006</td>
+<td class="p-4">Zainab Malik</td>
+<td class="p-4 font-bold">₹999</td>
+<td class="p-4">
+<span class="px-2.5 py-1 text-xs rounded-full bg-blue-100 text-blue-800 font-bold">Shipped</span>
+</td>
+<td class="p-4 text-right">
+<button class="text-on-surface-variant hover:text-primary p-1">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary p-1 ml-2">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-high border-t border-outline/20 bg-surface-container dark:bg-surface-container-high">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-gutter py-space-xl max-w-7xl mx-auto gap-space-lg">
+<div class="flex items-center gap-space-md">
+<span class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary">ZEHRA MODEST</span>
+</div>
+<div class="flex flex-wrap gap-space-md justify-center font-body-sm text-on-surface-variant">
+<a class="hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Privacy Policy</a>
+<a class="hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Terms of Service</a>
+<a class="hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Shipping &amp; Returns</a>
+<a class="hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Contact Us</a>
+</div>
+<p class="font-body-sm text-on-surface-variant">© 2026 ZEHRA MODEST. All Rights Reserved.</p>
+</div>
+</footer>
+
+
+</body></html>

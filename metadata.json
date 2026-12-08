@@ -1,0 +1,8 @@
+{
+  "name": "ZEHRA MODEST",
+  "description": "Luxury modest fashion boutique featuring premium hijabs, niqabs, stoles, abayas, and accessories with secure checkout, order tracking, and admin inventory management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

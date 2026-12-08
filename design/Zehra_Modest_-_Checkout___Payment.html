@@ -1,0 +1,427 @@
+<!DOCTYPE html><html class="h-full" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Checkout | ZEHRA MODEST</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed-dim": "#d3c4b8",
+            "surface-bright": "#fcf9f5",
+            "outline-variant": "#c4c7c7",
+            "error-container": "#ffdad6",
+            "on-background": "#1c1c1a",
+            "surface-container-high": "#ebe8e4",
+            "tertiary-container": "#221a13",
+            "surface-container": "#f0ede9",
+            "primary-fixed-dim": "#c8c6c5",
+            "secondary": "#725b38",
+            "surface-container-low": "#f6f3ef",
+            "on-secondary-container": "#78603e",
+            "on-primary": "#ffffff",
+            "on-error-container": "#93000a",
+            "on-primary-fixed-variant": "#474746",
+            "on-tertiary-fixed-variant": "#4f453c",
+            "on-primary-container": "#858383",
+            "outline": "#747878",
+            "on-error": "#ffffff",
+            "on-secondary-fixed-variant": "#584323",
+            "tertiary": "#000000",
+            "secondary-fixed-dim": "#e0c298",
+            "tertiary-fixed": "#f0e0d3",
+            "on-tertiary": "#ffffff",
+            "background": "#fcf9f5",
+            "on-surface": "#1c1c1a",
+            "on-primary-fixed": "#1c1b1b",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#444748",
+            "inverse-surface": "#31302e",
+            "surface-tint": "#5f5e5e",
+            "inverse-primary": "#c8c6c5",
+            "surface-variant": "#e5e2de",
+            "secondary-container": "#fedeb2",
+            "error": "#ba1a1a",
+            "on-tertiary-container": "#8e8277",
+            "surface": "#fcf9f5",
+            "inverse-on-surface": "#f3f0ec",
+            "primary": "#000000",
+            "primary-container": "#1c1b1b",
+            "on-tertiary-fixed": "#221a13",
+            "surface-container-highest": "#e5e2de",
+            "surface-dim": "#dcdad6",
+            "on-secondary-fixed": "#281800",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed": "#e5e2e1",
+            "secondary-fixed": "#fedeb2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xl": "3rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Poppins"],
+            "body-lg": ["Poppins"],
+            "headline-xl-mobile": ["Playfair Display"],
+            "headline-xl": ["Playfair Display"],
+            "body-sm": ["Poppins"],
+            "label-md": ["Poppins"],
+            "headline-lg": ["Playfair Display"],
+            "headline-sm": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-md": ["Poppins"],
+            "headline-md": ["Playfair Display"]
+          },
+          "fontSize": {
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-xl-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+            "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-full flex flex-col justify-between selection:bg-tertiary-fixed-dim selection:text-tertiary" style="cursor: grabbing; user-select: none;">
+<!-- TopNavBar Header -->
+<header class="bg-surface dark:bg-inverse-surface sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-gutter py-space-md max-w-7xl mx-auto">
+<div class="flex items-center gap-space-md">
+<a class="flex items-center gap-2" href="#">
+<img alt="Zehra Modest Logo" class="h-16 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqqP52qcDOAHZ042QuP1BHD5ib8PdAnyociJd3bCb8_i6PXIayIGvdeSDKSoWrUC9oKkWa3_uyaDp6ueNpyiSG9EpSo3T8_i409zbeH6AmW9rA7ZzOreLRf72MYG91XPJlq4YWjc0pW5CTfidWCyDs4wECmqWAXCxUst5DH4NztsrNPWca-WWrFwUtstz_f-038lZkc73c9tpuYCuGQGmWu70kLXhfV3gFXzagRre2aeKxAH1X7BW9fw">
+<span class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary tracking-wider">ZEHRA MODEST</span>
+</a>
+</div>
+<!-- Desktop Navigation Links -->
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Home</a>
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Shop</a>
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Categories</a>
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">About</a>
+<a class="text-label-md font-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Contact</a>
+</nav>
+<!-- Trailing Actions -->
+<div class="flex items-center space-x-4">
+<button aria-label="Currency" class="text-on-surface-variant hover:text-primary transition-all duration-200">
+<span class="material-symbols-outlined">currency_exchange</span>
+</button>
+<button aria-label="Search" class="text-on-surface-variant hover:text-primary transition-all duration-200">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button aria-label="Shopping Bag" class="text-on-surface-variant hover:text-primary transition-all duration-200 relative">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary rounded-full text-[10px] w-4 h-4 flex items-center justify-center font-bold">2</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Checkout Content -->
+<main class="flex-grow max-w-7xl w-full mx-auto px-gutter py-space-xl">
+<!-- Breadcrumb / Checkout Header -->
+<div class="mb-space-lg">
+<div class="flex items-center gap-2 text-sm text-on-surface-variant mb-2">
+<span>Cart</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-primary font-medium">Checkout</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span>Confirmation</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Secure Checkout</h1>
+<p class="text-body-md text-on-surface-variant mt-1">Complete your purchase with encrypted luxury assurance.</p>
+</div>
+<!-- Layout Grid: 2 Columns on Desktop -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Forms & Payment (7 cols) -->
+<div class="lg:col-span-7 space-y-space-lg">
+<!-- Section 1: Delivery Address -->
+<section class="bg-surface-container-low p-space-lg rounded-xl border border-outline/20">
+<div class="flex justify-between items-center mb-space-md">
+<h2 class="font-headline-sm text-headline-sm text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+              1. Delivery Address
+            </h2>
+<button class="text-xs uppercase tracking-wider font-semibold text-secondary hover:underline">Change</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<label class="border-2 border-primary bg-surface p-4 rounded-lg cursor-pointer relative block">
+<input checked="" class="absolute top-4 right-4 text-primary focus:ring-primary" name="address" type="radio">
+<span class="block font-semibold text-primary mb-1">Amina Khan</span>
+<span class="block text-body-sm text-on-surface-variant">Flat 402, Imperial Heights, Pali Hill, Bandra West</span>
+<span class="block text-body-sm text-on-surface-variant">Mumbai, Maharashtra - 400050</span>
+<span class="block text-body-sm text-on-surface-variant mt-2 font-medium">Phone: +91 98765 43210</span>
+</label>
+<label class="border border-outline/30 bg-surface/50 hover:bg-surface p-4 rounded-lg cursor-pointer relative block transition-all">
+<input class="absolute top-4 right-4 text-primary focus:ring-primary" name="address" type="radio">
+<span class="block font-semibold text-primary mb-1">Amina Khan (Work)</span>
+<span class="block text-body-sm text-on-surface-variant">Tower B, BKC Financial Centre, Bandra Kurla Complex</span>
+<span class="block text-body-sm text-on-surface-variant">Mumbai, Maharashtra - 400051</span>
+<span class="block text-body-sm text-on-surface-variant mt-2 font-medium">Phone: +91 98765 43210</span>
+</label>
+</div>
+<button class="mt-4 text-sm font-medium text-secondary hover:text-primary flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-sm">add</span> Add New Address
+          </button>
+</section>
+<!-- Section 2: Payment Methods (Robust UPI + Cards + NetBanking + COD) -->
+<section class="bg-surface-container-low p-space-lg rounded-xl border border-outline/20">
+<h2 class="font-headline-sm text-headline-sm text-primary flex items-center gap-2 mb-space-md">
+<span class="material-symbols-outlined text-primary">payments</span>
+            2. Payment Method
+          </h2>
+<div class="space-y-4" id="payment-accordion">
+<!-- UPI Option -->
+<div class="border border-outline/20 rounded-lg bg-surface overflow-hidden">
+<label class="flex items-center justify-between p-4 cursor-pointer bg-surface hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="text-primary focus:ring-primary" name="payment_method" onclick="togglePayment('upi')" type="radio">
+<div>
+<span class="font-semibold text-primary block">UPI (Google Pay, PhonePe, Paytm, QR)</span>
+<span class="text-body-sm text-on-surface-variant">Instant payment using UPI apps or QR code</span>
+</div>
+</div>
+<div class="flex gap-2 items-center">
+<span class="text-xs bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded font-medium">Fastest</span>
+</div>
+</label>
+<!-- UPI Sub-options Container -->
+<div class="p-4 border-t border-outline/10 bg-surface-container-lowest space-y-4" id="upi-content">
+<div class="grid grid-cols-3 gap-3">
+<button class="border border-outline/30 rounded p-3 text-center hover:border-primary transition-all flex flex-col items-center gap-1" type="button">
+<span class="material-symbols-outlined text-primary">bolt</span>
+<span class="text-xs font-medium">Google Pay</span>
+</button>
+<button class="border border-outline/30 rounded p-3 text-center hover:border-primary transition-all flex flex-col items-center gap-1" type="button">
+<span class="material-symbols-outlined text-primary">phone_iphone</span>
+<span class="text-xs font-medium">PhonePe</span>
+</button>
+<button class="border border-outline/30 rounded p-3 text-center hover:border-primary transition-all flex flex-col items-center gap-1" type="button">
+<span class="material-symbols-outlined text-primary">account_balance_wallet</span>
+<span class="text-xs font-medium">Paytm</span>
+</button>
+</div>
+<div class="pt-2">
+<label class="block text-body-sm font-medium text-on-surface-variant mb-1">Or enter UPI ID / VPA</label>
+<div class="flex gap-2">
+<input class="flex-grow rounded border-outline/40 bg-surface text-sm focus:border-primary focus:ring-primary" placeholder="username@okhdfcbank" type="text">
+<button class="bg-primary text-on-primary px-4 py-2 rounded text-sm font-medium hover:opacity-90" type="button">Verify</button>
+</div>
+</div>
+<div class="text-center pt-2">
+<span class="text-xs text-on-surface-variant block mb-2">Or Scan QR Code to Pay</span>
+<div class="inline-block p-2 bg-white border border-outline/20 rounded">
+<img class="w-32 h-32 object-contain mx-auto" data-alt="A detailed high resolution QR code graphic rendered in minimalist black and white for digital UPI mobile wallet payments in an elegant luxury boutique context. The QR code is framed by a thin crisp border with subtle branding elements of a high-end fashion label." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTBXWRH5XfxiIct3g7oDfuaBwc4D1Rt_kEkjDpNrurgksT3iomiuibWXOOxiK7ljsqDE0wZcdfVUvh83YAjsw_z64zi9Z5abpg2nUDl3Nxgyy6QQGM1Zezgv1zqfz1pzJlUtJYrEOGcQKhUdA7YHrEG9Zz8kvHafj4xyX4iTVAzfYIZHWEg4OF7OaklnlAFHN8cjVLqaBqgAzaDKwvDBeAPNF2udnT9-LYT984jNyB">
+</div>
+<span class="text-xs text-on-surface-variant block mt-1">Scan with any UPI app</span>
+</div>
+</div>
+</div>
+<!-- Credit / Debit Card Option -->
+<div class="border border-outline/20 rounded-lg bg-surface overflow-hidden">
+<label class="flex items-center justify-between p-4 cursor-pointer bg-surface hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-3">
+<input class="text-primary focus:ring-primary" name="payment_method" onclick="togglePayment('card')" type="radio">
+<div>
+<span class="font-semibold text-primary block">Credit / Debit Card</span>
+<span class="text-body-sm text-on-surface-variant">Visa, MasterCard, RuPay, Maestro</span>
+</div>
+</div>
+<div class="flex gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">credit_card</span>
+</div>
+</label>
+<div class="hidden p-4 border-t border-outline/10 bg-surface-container-lowest space-y-3" id="card-content">
+<div>
+<label class="block text-body-sm text-on-surface-variant mb-1">Card Number</label>
+<input class="w-full rounded border-outline/40 bg-surface text-sm focus:border-primary focus:ring-primary" placeholder="4111 2222 3333 4444" type="text">
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div>
+<label class="block text-body-sm text-on-surface-variant mb-1">Expiry (MM/YY)</label>
+<input class="w-full rounded border-outline/40 bg-surface text-sm focus:border-primary focus:ring-primary" placeholder="MM/YY" type="text">
+</div>
+<div>
+<label class="block text-body-sm text-on-surface-variant mb-1">CVV</label>
+<input class="w-full rounded border-outline/40 bg-surface text-sm focus:border-primary focus:ring-primary" maxlength="4" placeholder="123" type="password">
+</div>
+</div>
+<div>
+<label class="block text-body-sm text-on-surface-variant mb-1">Name on Card</label>
+<input class="w-full rounded border-outline/40 bg-surface text-sm focus:border-primary focus:ring-primary" placeholder="Amina Khan" type="text">
+</div>
+</div>
+</div>
+<!-- Net Banking Option -->
+<div class="border border-outline/20 rounded-lg bg-surface overflow-hidden">
+<label class="flex items-center justify-between p-4 cursor-pointer bg-surface hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-3">
+<input class="text-primary focus:ring-primary" name="payment_method" onclick="togglePayment('netbanking')" type="radio">
+<div>
+<span class="font-semibold text-primary block">Net Banking</span>
+<span class="text-body-sm text-on-surface-variant">All major Indian banks supported</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">account_balance</span>
+</label>
+<div class="hidden p-4 border-t border-outline/10 bg-surface-container-lowest" id="netbanking-content">
+<select class="w-full rounded border-outline/40 bg-surface text-sm focus:border-primary focus:ring-primary">
+<option>Select Your Bank</option>
+<option>HDFC Bank</option>
+<option>ICICI Bank</option>
+<option>State Bank of India</option>
+<option>Axis Bank</option>
+<option>Kotak Mahindra Bank</option>
+</select>
+</div>
+</div>
+<!-- Cash on Delivery Option -->
+<div class="border border-outline/20 rounded-lg bg-surface overflow-hidden">
+<label class="flex items-center justify-between p-4 cursor-pointer bg-surface hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-3">
+<input class="text-primary focus:ring-primary" name="payment_method" onclick="togglePayment('cod')" type="radio">
+<div>
+<span class="font-semibold text-primary block">Cash on Delivery (COD)</span>
+<span class="text-body-sm text-on-surface-variant">Pay securely with cash upon delivery</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">local_atm</span>
+</label>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary & Totals (5 cols) -->
+<div class="lg:col-span-5 space-y-space-lg">
+<div class="bg-surface-container-low p-space-lg rounded-xl border border-outline/20 sticky top-24">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-space-md flex items-center justify-between">
+<span>Order Summary</span>
+<span class="text-xs font-normal text-on-surface-variant">2 Items</span>
+</h2>
+<!-- Items List -->
+<div class="space-y-4 mb-space-md max-h-72 overflow-y-auto pr-1">
+<div class="flex gap-4 items-center pb-4 border-b border-outline/10">
+<div class="w-16 h-20 bg-surface-container rounded overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A professional studio product photograph of an elegant black modest maxi dress featuring clean minimalist lines, long sleeves, and premium crepe fabric. The background is a soft warm ivory tone with diffused studio lighting highlighting the texture and modest silhouette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmiOvRXgAWn9u2MRpG8QETdbRSNP7ydgxfDK-8VxeoB6t_VDENDlDBW5L4KIYTmB0DB7_2vQfLDxCSQhq5Tow0jOCxUSCMvtTQSNh9JR6VDJGSZZMW_ZzaCFJ1dLUFj3LH4_siBHWGdcsKOm-GsEGWV_yd9w_D6WVZlIlMiYQnyAIZLN3OKOZJ9r_3rXrnKLsuy8yZa-NaTL-BetG2aPxz2bwv064UWYzLXtPBdBwI">
+</div>
+<div class="flex-grow">
+<h4 class="font-semibold text-sm text-primary">Noor Silk Abaya Dress</h4>
+<p class="text-body-sm text-on-surface-variant">Size: M | Color: Midnight Black</p>
+<div class="flex justify-between items-center mt-1">
+<span class="text-xs text-on-surface-variant">Qty: 1</span>
+<span class="font-semibold text-sm text-primary">₹6,499</span>
+</div>
+</div>
+</div>
+<div class="flex gap-4 items-center pb-4 border-b border-outline/10">
+<div class="w-16 h-20 bg-surface-container rounded overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A high fashion studio photograph of a luxury champagne beige modal hijab draped gracefully over an invisible mannequin. The lighting is soft and warm, emphasizing the delicate fabric weave and sophisticated modest aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-IDc-Fl2LofXwxEv6N-K6VTP04ZOEqIgLSeVw2WVjEtYmQRAaKbbqzN1wpdLjOYnl-pdWTN6wn2TvYfx53fWXaV-jgeFj2UCezsca2u_gZm4KHKkFbHoK8vdWkt4fBBIKndb-ZoqsREqOhmxoHVwNT2NCVGgUL83lK_4NpO7eQCpq0m3xQM5jiNc2tdbFh2yjkw3KmzpX9pdskqDhi59ZOtxm6gMeMNM4BI18Y-cj">
+</div>
+<div class="flex-grow">
+<h4 class="font-semibold text-sm text-primary">Zahra Signature Modal Hijab</h4>
+<p class="text-body-sm text-on-surface-variant">Color: Champagne Beige</p>
+<div class="flex justify-between items-center mt-1">
+<span class="text-xs text-on-surface-variant">Qty: 1</span>
+<span class="font-semibold text-sm text-primary">₹1,499</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Promo Code Input -->
+<div class="mb-space-md">
+<div class="flex gap-2">
+<input class="flex-grow rounded border-outline/40 bg-surface text-sm focus:border-primary focus:ring-primary uppercase" placeholder="Promo Code (e.g. ZEHRA10)" type="text">
+<button class="border border-primary text-primary px-4 py-2 rounded text-sm font-medium hover:bg-primary hover:text-on-primary transition-colors" type="button">Apply</button>
+</div>
+</div>
+<!-- Cost Breakdown -->
+<div class="space-y-2 text-sm pt-4 border-t border-outline/20">
+<div class="flex justify-between text-on-surface-variant">
+<span>Subtotal</span>
+<span>₹7,998</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Shipping</span>
+<span class="text-secondary font-medium">FREE</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Estimated GST (5%)</span>
+<span>₹399</span>
+</div>
+<div class="flex justify-between text-primary font-bold text-base pt-2 border-t border-outline/20">
+<span>Total Amount</span>
+<span>₹8,397</span>
+</div>
+</div>
+<!-- Secure SSL Badge -->
+<div class="flex items-center gap-2 my-space-md p-3 bg-surface rounded border border-outline/20 text-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary">lock</span>
+<span>256-Bit SSL Encrypted &amp; Secure Checkout with Buyer Protection Guarantee.</span>
+</div>
+<!-- Prominent Place Order CTA -->
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-bold text-base uppercase tracking-wider hover:opacity-90 transition-opacity shadow-sm flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">verified_user</span>
+            Place Order • ₹8,397
+          </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-high border-t border-outline/20 mt-space-xl">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-gutter py-space-xl max-w-7xl mx-auto gap-space-lg">
+<div class="flex items-center gap-2">
+<span class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary">ZEHRA MODEST</span>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-body-sm font-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Privacy Policy</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Terms of Service</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Shipping &amp; Returns</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-all duration-200" href="#">Contact Us</a>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant dark:text-surface-variant">© 2026 ZEHRA MODEST. All Rights Reserved.</p>
+</div>
+</footer>
+<!-- Script for payment method switching -->
+<script>
+    function togglePayment(type) {
+      document.getElementById('upi-content').classList.add('hidden');
+      document.getElementById('card-content').classList.add('hidden');
+      document.getElementById('netbanking-content').classList.add('hidden');
+
+      if(type === 'upi') {
+        document.getElementById('upi-content').classList.remove('hidden');
+      } else if(type === 'card') {
+        document.getElementById('card-content').classList.remove('hidden');
+      } else if(type === 'netbanking') {
+        document.getElementById('netbanking-content').classList.remove('hidden');
+      }
+    }
+  </script>
+
+
+</body></html>
